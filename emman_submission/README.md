@@ -1,0 +1,1 @@
+The public dataset is too big to submit using the GitHub website. Once the files are received, either put geolife_public_dataset_final.csv and Group_Dataset.csv in the same folder as Random_Forest_Classifier_Final.py.
